@@ -38,3 +38,15 @@ Statistical learning workflows, modeling, and exploratory data analysis implemen
 [Read Interactive Notebook](r_medical_project1.ipynb){.btn .btn-primary .btn-sm} [View Source on GitHub](https://github.com/mabdgold1369/R---coding/blob/main/r_medical_project1.ipynb){.btn .btn-outline-secondary .btn-sm}
 :::
 :::
+
+::: {.g-col-12 .g-col-md-6}
+::: {.callout-warning appearance="simple"}
+## 🤗 Interactive Streamlit App
+Interactive encoder AG News dashboard hosted on Hugging Face Spaces.
+
+* **Format:** Live Web App (Streamlit)
+* **Note:** *Hosted on free tier—may take some time to wake up if inactive.*
+
+[Launch Live App](https://huggingface.co/spaces/MabdUni/ag_news_beta){.btn .btn-warning .btn-sm}[View Source on GitHub](https://github.com/mabdgold1369/ag_news){.btn .btn-outline-secondary .btn-sm}
+:::
+:::
