@@ -1,3 +1,30 @@
 ---
-title: "My Github"
+title: "My Selected Projects"
 ---
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+::: {.callout-note appearance="simple"}
+## ISLP Python Analysis
+Statistical learning workflows, modeling, and exploratory data analysis implemented in Python.
+
+* **Format:** Jupyter Notebook
+* **Tools:** Python, Pandas, Scikit-Learn
+
+[Read Interactive Notebook](python_medical_project.ipynb){.btn .btn-primary .btn-sm} [View Source on GitHub](https://github.com/mabdgold1369/ISLP-python/tree/main/personal_project(1)){.btn .btn-outline-secondary .btn-sm}
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {.callout-tip appearance="simple"}
+## DuckDB Data Project
+End-to-end analytical SQL pipeline organized as a modular project directory rather than a single notebook.
+
+* **Format:** Structured Repository (`src/`, `sql/`, `data/`)
+* **Tools:** DuckDB, SQL, Python
+
+[Explore Repository on GitHub](https://github.com/mabdgold1369/duckdb-project){.btn .btn-primary .btn-sm}
+:::
+:::
+
+:::
