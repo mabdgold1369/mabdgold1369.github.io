@@ -5,7 +5,7 @@ title: "My Selected Projects"
 
 ::: {.g-col-12 .g-col-md-6}
 ::: {.callout-note appearance="simple"}
-## ISLP Python Analysis
+## Medical Python Analysis Notebook
 Statistical learning workflows, modeling, and exploratory data analysis implemented in Python.
 
 * **Format:** Jupyter Notebook
@@ -27,4 +27,14 @@ End-to-end analytical SQL pipeline organized as a modular project directory rath
 :::
 :::
 
+::: {.g-col-12 .g-col-md-6}
+::: {.callout-warning appearance="simple"}
+## Medical R Analysis Notebook
+Statistical learning workflows, modeling, and exploratory data analysis implemented in R. Counterpart to Medical Python Analysis Notebook.
+
+* **Format:** Jupyter Notebook
+* **Tools:** R, Tidyverse, Zoo
+
+[Read Interactive Notebook](r_medical_project1.ipynb){.btn .btn-primary .btn-sm} [View Source on GitHub](https://github.com/mabdgold1369/R---coding/blob/main/r_medical_project1.ipynb){.btn .btn-outline-secondary .btn-sm}
+:::
 :::
