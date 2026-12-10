@@ -50,3 +50,15 @@ Interactive encoder AG News dashboard hosted on Hugging Face Spaces.
 [Launch Live App](https://huggingface.co/spaces/MabdUni/ag_news_beta){.btn .btn-warning .btn-sm}[View Source on GitHub](https://github.com/mabdgold1369/ag_news){.btn .btn-outline-secondary .btn-sm}
 :::
 :::
+
+::: {.g-col-12 .g-col-md-6}
+::: {.callout-warning appearance="simple"}
+## R Statistical Analysis Report
+An R-based summary of a Python project revolving around Digital Divide. Includes visualizations and statstical analyses implemented in R.
+
+* **Format:** Rendered HTML Report
+* **Tools:** R, ggplot2, Quarto, dplyr, MASS
+
+[Read Report](analysis.html){.btn .btn-warning .btn-sm} [View Source on GitHub](https://github.com/mabdgold1369/old_project_r){.btn .btn-outline-secondary .btn-sm}
+:::
+:::
