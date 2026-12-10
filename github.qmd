@@ -52,9 +52,9 @@ Interactive encoder AG News dashboard hosted on Hugging Face Spaces.
 :::
 
 ::: {.g-col-12 .g-col-md-6}
-::: {.callout-warning appearance="simple"}
+::: {.callout-note appearance="simple"}
 ## R Statistical Analysis Report
-An R-based summary of a Python project revolving around Digital Divide. Includes visualizations and statstical analyses implemented in R.
+An R-based summary of a Python project revolving around Digital Divide. Includes visualizations and statistical analyses implemented in R.
 
 * **Format:** Rendered HTML Report
 * **Tools:** R, ggplot2, Quarto, dplyr, MASS
