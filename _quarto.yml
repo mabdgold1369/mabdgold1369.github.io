@@ -31,6 +31,9 @@ format:
       light: [cosmo, styles.css]
       dark: [darkly, styles.css]
     toc: true
+resources: 
+  - styles.css
+  - analysis_files/
 
 
 
