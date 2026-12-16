@@ -48,7 +48,8 @@ An R-based analysis of bin use efficency in a city builing's waste collection si
 * **Tools:** R, ggplot2, Quarto
 [Read Report](report.html){.btn .btn-tip .btn-sm} [View Source on GitHub](https://github.com/mabdgold1369/bins){.btn .btn-outline-secondary .btn-sm}
 
-
+:::
+:::
 
 ::: {.g-col-12 .g-col-md-6}
 ::: {.callout-note appearance="simple"}
