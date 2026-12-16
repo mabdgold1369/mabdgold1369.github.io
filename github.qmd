@@ -28,7 +28,7 @@ End-to-end analytical SQL pipeline organized as a modular project directory rath
 :::
 
 ::: {.g-col-12 .g-col-md-6}
-::: {.callout-warning appearance="simple"}
+::: {.callout-note appearance="simple"}
 ## Medical R Analysis Notebook
 Statistical learning workflows, modeling, and exploratory data analysis implemented in R. Counterpart to Medical Python Analysis Notebook.
 
@@ -40,16 +40,15 @@ Statistical learning workflows, modeling, and exploratory data analysis implemen
 :::
 
 ::: {.g-col-12 .g-col-md-6}
-::: {.callout-warning appearance="simple"}
-## 🤗 Interactive Streamlit App
-Interactive encoder AG News dashboard hosted on Hugging Face Spaces.
+::: {.callout-tip appearance="simple"}
+## Analysis of Bins
+An R-based analysis of bin use efficency in a city builing's waste collection site. Includes visualizations and statistical analyses.
 
-* **Format:** Live Web App (Streamlit)
-* **Note:** *Hosted on free tier—may take some time to wake up if inactive.*
+* **Format:** Rendered HTML Report
+* **Tools:** R, ggplot2, Quarto
+[Read Report](report.html){.btn .btn-tip .btn-sm} [View Source on GitHub](https://github.com/mabdgold1369/bins){.btn .btn-outline-secondary .btn-sm}
 
-[Launch Live App](https://huggingface.co/spaces/MabdUni/ag_news_beta){.btn .btn-warning .btn-sm}[View Source on GitHub](https://github.com/mabdgold1369/ag_news){.btn .btn-outline-secondary .btn-sm}
-:::
-:::
+
 
 ::: {.g-col-12 .g-col-md-6}
 ::: {.callout-note appearance="simple"}
@@ -59,6 +58,6 @@ An R-based summary of a Python project revolving around Digital Divide. Includes
 * **Format:** Rendered HTML Report
 * **Tools:** R, ggplot2, Quarto, dplyr, MASS
 
-[Read Report](analysis.html){.btn .btn-warning .btn-sm} [View Source on GitHub](https://github.com/mabdgold1369/old_project_r){.btn .btn-outline-secondary .btn-sm}
+[Read Report](analysis.html){.btn .btn-note .btn-sm} [View Source on GitHub](https://github.com/mabdgold1369/old_project_r){.btn .btn-outline-secondary .btn-sm}
 :::
 :::
