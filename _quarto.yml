@@ -34,6 +34,7 @@ format:
 resources: 
   - styles.css
   - analysis_files/
+  - report_files/
 
 
 
