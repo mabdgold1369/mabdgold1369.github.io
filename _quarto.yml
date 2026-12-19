@@ -35,6 +35,7 @@ resources:
   - styles.css
   - analysis_files/
   - report_files/**
+  - bin_diagram.drawio.svg
 
 
 
